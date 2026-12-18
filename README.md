@@ -10,4 +10,12 @@ Collection of combinational and sequential digital circuits simulated in Logisim
 1. Download and open **Logisim**.
 2. Open any `.circ` file from the folders above.
 3. Enable simulation (`Simulate → Simulation Enabled`) and toggle clock/inputs.
+# DLD Logisim Circuits
 
+Digital Logic Design circuits built and verified in Logisim.
+
+## Projects
+- [01 - Logic Gates](./01-logic-gates)
+- [02 - Combinational Circuits](./02-combinational-circuits)
+- [03 - Sequential Circuits](./03-sequential-circuits)
+-
